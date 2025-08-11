@@ -1,3 +1,6 @@
+# hgr2png.py by Digarok
+# adapted from hgr2png.c by Deater
+# -> https://github.com/deater/dos33fsprogs/blob/master/utils/hgr-utils/hgr2png.c
 from PIL import Image
 import sys
 import struct

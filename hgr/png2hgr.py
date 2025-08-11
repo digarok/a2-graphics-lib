@@ -57,7 +57,10 @@ def distance3d(xyz1, xyz2):
     y2 = (xyz2 >> 8) & 0xFF   # Middle byte
     z2 = xyz2 & 0xFF          # Low byte
     return sqrt((x2 - x1)**2 + (y2 - y1)**2 + (z2 - z1)**2)
- 
+
+# Map RGB to closest Apple II color index
+# I'm using IIgs palette colors but it's fine since 
+# we only care about the closest match.
 def convert_closest_color(rgb):
     map = {
     # IIGS colors 
